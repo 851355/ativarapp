@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVIATOR REVOLUTION</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #d40000;
+            padding: 15px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .alerta {
+            background: #ffcc00;
+            color: #000;
+            padding: 12px;
+            font-size: 18px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #ff2a2a;
+            text-align: center;
+        }
+
+        .planos {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .plano {
+            background: #1a1a1a;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #333;
+        }
+
+        .plano h3 {
+            margin: 0;
+            font-size: 20px;
+            color: #ff4040;
+        }
+
+        .plano p {
+            margin: 8px 0;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #ff0000;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #cc0000;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    AVIATOR REVOLUTION
+</header>
+
+<div class="alerta">
+    ⚠️ Ative o seu aplicativo para começar a usar
+</div>
+
+<div class="container">
+    <h2>PLANOS DE PAGAMENTO (MozPay)</h2>
+
+    <div class="planos">
+
+        <!-- Plano 2 dias -->
+        <div class="plano">
+            <h3>Plano 2 Dias</h3>
+            <p><strong>Preço:</strong> 250 MT</p>
+            <button onclick="pagar('250')">Pagar 250 MT</button>
+        </div>
+
+        <!-- Plano Semanal -->
+        <div class="plano">
+            <h3>Plano Semanal</h3>
+            <p><strong>Preço:</strong> 550 MT</p>
+            <button onclick="pagar('550')">Pagar 550 MT</button>
+        </div>
+
+        <!-- Plano Mensal -->
+        <div class="plano">
+            <h3>Plano Mensal</h3>
+            <p><strong>Preço:</strong> 1500 MT</p>
+            <button onclick="pagar('1500')">Pagar 1500 MT</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function pagar(valor) {
+        alert("Redirecionando para pagamento MozPay de " + valor + " MT...");
+        // Conexão com API MozPay entra aqui
+        // Exemplo:
+        // window.location.href = "https://api.mozpay.com/pay?amount=" + valor;
+    }
+</script>
+
+</body>
+</html>
